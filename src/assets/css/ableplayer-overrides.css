@@ -1,0 +1,11 @@
+/* Ajustes propios sobre ableplayer.css (no tocar el vendor). */
+
+.able-player-wrapper {
+  width: 100%;
+}
+
+.able-player-wrapper .able-player,
+.able-player-wrapper video {
+  width: 100% !important;
+  height: auto !important;
+}
