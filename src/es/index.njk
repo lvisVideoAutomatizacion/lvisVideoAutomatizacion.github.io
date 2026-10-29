@@ -11,8 +11,7 @@ extraScripts:
 ---
 {% import "macros/cta.njk" as cta %}
 
-{# TODO: sustituir por el bucket/CloudFront reales una vez creada la infraestructura S3. #}
-{% set heroVideoBase = "https://PENDING-BUCKET.s3.PENDING-REGION.amazonaws.com/videos" %}
+{% set heroVideoBase = "https://lvis-services-test.s3.eu-west-1.amazonaws.com/web_public_videos" %}
 
 {% macro heroStatCard(number, label) %}
 <div class="hero-stat-card">
@@ -76,12 +75,9 @@ extraScripts:
 
     <div class="col">
       <div class="able-player-wrapper">
-        <video id="hero-video" data-able-player preload="auto" crossorigin="anonymous" aria-describedby="video-descripcion">
-          <!-- TODO: subir a S3 y sustituir por las URLs reales (ver heroVideoBase arriba) -->
-          <source type="video/webm" src="{{ heroVideoBase }}/hero-es.webm" data-sign-src="{{ heroVideoBase }}/hero-es-lengua-signos.webm">
+        <video id="hero-video" data-able-player preload="auto" aria-describedby="video-descripcion">
           <source type="video/mp4" src="{{ heroVideoBase }}/hero-es.mp4" data-sign-src="{{ heroVideoBase }}/hero-es-lengua-signos.mp4">
-          <track kind="captions" srclang="es" src="/assets/videos/hero-es.vtt" label="Español">
-          <track kind="descriptions" srclang="es" src="/assets/videos/hero-es-ad.vtt" label="Audiodescripción">
+          {# TODO: añadir <track> de subtítulos y audiodescripción cuando existan los .vtt #}
         </video>
         <div id="video-descripcion" class="sr-only">Ejemplo de contenido audiovisual accesible con audiodescripción, subtítulos cerrados y transcripción para facilitar el acceso a todas las personas.</div>
       </div>
