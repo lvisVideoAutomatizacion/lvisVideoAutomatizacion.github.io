@@ -2900,12 +2900,19 @@ footer .footer-legal-links a:hover {
 
 .examples-featured-header {
 	text-align: center;
-	max-width: 720px;
+	max-width: 980px;
 	margin: 0 auto 40px;
 }
 
 .examples-featured-header h1 {
+	font-size: 36px;
+	line-height: 44px;
 	margin-bottom: 8px;
+}
+
+.examples-featured-header h2 {
+	font-size: 20px;
+	line-height: 30px;
 }
 
 .examples-featured-player {
