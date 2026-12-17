@@ -1,17 +1,8 @@
 ---
 layout: base.njk
 title: Inicio
-extraStyles:
-  - /assets/css/ableplayer.css
-  - /assets/css/ableplayer-overrides.css
-extraScripts:
-  - /assets/js/vendor/jquery-3.7.1.min.js
-  - /assets/js/vendor/ableplayer/ableplayer.min.js
-  - /assets/js/ableplayer-noconflict.js
 ---
 {% import "macros/cta.njk" as cta %}
-
-{% set heroVideoBase = "https://lvis-services-test.s3.eu-west-1.amazonaws.com/web_public_videos" %}
 
 {% macro heroStatCard(number, label) %}
 <div class="hero-stat-card">
@@ -74,11 +65,8 @@ extraScripts:
     </div>
 
     <div class="col">
-      <div class="able-player-wrapper">
-        <video id="hero-video" data-able-player preload="auto" aria-describedby="video-descripcion">
-          <source type="video/mp4" src="{{ heroVideoBase }}/hero-es.mp4" data-sign-src="{{ heroVideoBase }}/hero-es-lengua-signos.mp4">
-          {# TODO: añadir <track> de subtítulos y audiodescripción cuando existan los .vtt #}
-        </video>
+      <div class="iframe-content">
+        <iframe src="https://player.vimeo.com/video/1210709788?autopause=0&amp;muted=1&amp;badge=0&amp;player_id=0&amp;app_id=58479&amp;texttrack=es&amp;hl=es&amp;dnt=1" allow="fullscreen; picture-in-picture; clipboard-write" title="Vídeo accesible: creación de contenidos audiovisuales accesibles con audiodescripción, subtítulos y transcripción" aria-describedby="video-descripcion" allowfullscreen></iframe>
         <div id="video-descripcion" class="sr-only">Ejemplo de contenido audiovisual accesible con audiodescripción, subtítulos cerrados y transcripción para facilitar el acceso a todas las personas.</div>
       </div>
     </div>
