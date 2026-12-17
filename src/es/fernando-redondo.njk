@@ -27,7 +27,10 @@ extraScripts:
   <div class="examples-featured-player">
     <div class="able-player-wrapper">
       <video id="examples-charla-video" data-able-player preload="auto" aria-describedby="examples-charla-descripcion">
-        <source type="video/mp4" src="{{ charlaVideoBase }}/charla.mp4" data-sign-src="{{ charlaVideoBase }}/{{ signCountries[0].file }}">
+        <source type="video/mp4" src="{{ charlaVideoBase }}/charla.mp4" data-sign-src="{{ charlaVideoBase }}/{{ signCountries[0].file }}" data-desc-src="{{ charlaVideoBase }}/charla-ad.mp4">
+        <track kind="subtitles" srclang="es" src="/assets/videos/examples/charla-fernando-redondo/subtitles.vtt" label="Español">
+        <track kind="captions" srclang="es" src="/assets/videos/examples/charla-fernando-redondo/cc.vtt" label="Español (CC)" default>
+        <track kind="captions" srclang="es" src="/assets/videos/examples/charla-fernando-redondo/ad_cc.vtt" label="Español (CC + audiodescripción)">
       </video>
       <div id="examples-charla-descripcion" class="sr-only">Charla "Más allá del botón play: ¿Cómo hacer tus vídeos accesibles e inclusivos?" de Fernando Redondo, con interpretación en lengua de signos.</div>
     </div>

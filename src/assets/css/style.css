@@ -2891,6 +2891,11 @@ footer .footer-legal-links a:hover {
 	padding-bottom: 100px !important;
 	position: relative;
 	z-index: 1;
+	/* .wrapper pone font-size:0 a partir de 768px (truco para quitar huecos
+	   entre columnas inline-block); sin restaurarlo aquí, cualquier texto que
+	   dependa de tamaños relativos se vuelve invisible (p.ej. los subtítulos
+	   de Able Player, que usan font-size: 100%). */
+	font-size: 16px;
 }
 
 .examples-featured-header {

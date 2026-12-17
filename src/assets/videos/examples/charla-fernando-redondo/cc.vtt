@@ -1,0 +1,1858 @@
+WEBVTT
+
+00:00:08.662 --> 00:00:10.541
+(FERNANDO) Veis mi pantalla, ¿verdad?
+
+00:00:15.419 --> 00:00:17.399
+¡Perfecto! Pues empezamos.
+
+00:00:17.521 --> 00:00:20.290
+Bueno, pues como decíamos,
+vamos a hacer una charla
+
+00:00:20.300 --> 00:00:24.844
+donde vamos a hablar de cómo hacer
+los vídeos accesibles e inclusivos
+
+00:00:24.874 --> 00:00:27.144
+para que estén disponibles
+para todo el mundo.
+
+00:00:27.165 --> 00:00:27.872
+¿Perfecto?
+
+00:00:27.896 --> 00:00:32.995
+Entonces, ya me habéis presentado
+
+00:00:33.015 --> 00:00:34.610
+pero bueno, soy Fernando Redondo,
+
+00:00:34.629 --> 00:00:40.080
+llevamos trabajando en LViS Vally
+desde hace tres años,
+
+00:00:40.099 --> 00:00:43.083
+específicamente
+en accesibilidad multimedia.
+
+00:00:43.102 --> 00:00:46.605
+Y bueno, pues yo llevo en el mundo
+de la formación, la tecnología y el vídeo
+
+00:00:46.615 --> 00:00:48.150
+pues desde hace un montón de tiempo,
+
+00:00:48.183 --> 00:00:51.550
+o sea, que no voy a abundar
+más en la presentación.
+
+00:00:51.571 --> 00:00:54.282
+Tengo también un canal de vídeo
+de cocina,
+
+00:00:54.303 --> 00:00:56.129
+de recetas de cocina
+en inglés y en español.
+
+00:00:56.148 --> 00:00:59.440
+Si alguien quiere,
+pues más adelante me busca y lo vemos.
+
+00:00:59.691 --> 00:01:01.671
+¿Qué vamos a tratar
+en esta charla?
+
+00:01:01.691 --> 00:01:04.744
+Bueno, vamos a tener
+una brevísima introducción
+
+00:01:04.754 --> 00:01:06.322
+a la accesibilidad multimedia,
+
+00:01:06.429 --> 00:01:11.494
+y luego vamos a ir desgranando,
+ir cubriendo los distintos mecanismos
+
+00:01:11.744 --> 00:01:14.593
+que vamos a encontrar
+en los vídeos que son accesibles.
+
+00:01:14.690 --> 00:01:16.554
+Vamos a hablar de audiodescripción,
+
+00:01:16.670 --> 00:01:18.438
+de subtitulado accesible,
+
+00:01:18.516 --> 00:01:19.667
+de transcripciones,
+
+00:01:19.861 --> 00:01:22.631
+de lengua de signos,
+como decimos aquí en España,
+
+00:01:22.641 --> 00:01:25.546
+o lengua de señas,
+como decís vosotros;
+
+00:01:26.343 --> 00:01:30.815
+y de otras medidas de accesibilidad
+que podemos aplicar a los vídeos
+
+00:01:30.834 --> 00:01:35.283
+para que sean incluso más accesibles
+para distintos colectivos.
+
+00:01:35.399 --> 00:01:36.724
+Esto es un poco la agenda.
+
+00:01:36.801 --> 00:01:39.382
+Es verdad que cuando
+nos planteamos hacer una charla,
+
+00:01:39.392 --> 00:01:41.239
+o me planteo
+hacer una charla como esta
+
+00:01:41.289 --> 00:01:44.619
+pues hay veces que estoy tentado
+de hablar del consumo de vídeo,
+
+00:01:45.634 --> 00:01:50.724
+de cuán famoso o cuán grande
+es el volumen de vídeo,
+
+00:01:51.060 --> 00:01:54.461
+pero hoy no vamos a hablar de ello,
+tenemos una charla más concreta.
+
+00:01:54.577 --> 00:02:00.355
+También podríamos abordar esta charla
+desde el punto de vista de la legalidad
+
+00:02:00.375 --> 00:02:03.357
+de las normas, de los criterios;
+
+00:02:03.706 --> 00:02:06.052
+sería una charla interesante,
+pero muy teórica
+
+00:02:06.244 --> 00:02:08.225
+y tampoco vamos a abordarla.
+
+00:02:08.535 --> 00:02:10.707
+Entonces, al final, la idea,
+
+00:02:10.939 --> 00:02:13.479
+que subyace detrás
+de esta charla
+
+00:02:14.514 --> 00:02:19.064
+y lo que queremos entender entre todos
+es que, al final,
+
+00:02:19.074 --> 00:02:22.885
+bueno, pues yo creo que lo venimos
+repitiendo en todas las charlas del CLAU:
+
+00:02:23.089 --> 00:02:25.917
+que la accesibilidad no es solo
+una necesidad de unos,
+
+00:02:26.303 --> 00:02:27.629
+es una ventaja para todos.
+
+00:02:27.843 --> 00:02:33.100
+Y que, bueno, pues lo que es esencial
+para unos colectivos, unas personas,
+
+00:02:33.110 --> 00:02:36.439
+pues termina siendo útil
+para todos como sociedad.
+
+00:02:36.604 --> 00:02:39.201
+Por eso, cuando voy a hablar ahora,
+a continuación,
+
+00:02:39.739 --> 00:02:42.447
+de las distintas técnicas
+de accesibilidad,
+
+00:02:42.457 --> 00:02:43.703
+pues hay veces que diré:
+
+00:02:43.713 --> 00:02:46.281
+«Esto beneficia a estas personas,
+con estas características,
+
+00:02:46.291 --> 00:02:47.333
+con estas discapacidades»,
+
+00:02:47.343 --> 00:02:49.735
+pero también voy a enfocarme
+
+00:02:50.345 --> 00:02:54.034
+en poner ejemplos
+donde todos salimos beneficiados.
+
+00:02:54.297 --> 00:02:55.404
+¿Vale? Bueno.
+
+00:02:56.630 --> 00:02:58.136
+Antes de entrar en los vídeos,
+
+00:02:58.146 --> 00:03:02.516
+pues esta filosofía
+es la que se ilustra también un poco
+
+00:03:02.526 --> 00:03:04.223
+con el ejemplo de la rampa, ¿no?
+
+00:03:04.233 --> 00:03:07.806
+Cuando aquí,
+en las comunidades de vecinos,
+
+00:03:07.816 --> 00:03:10.047
+querían poner una rampa
+para un abuelito
+
+00:03:10.057 --> 00:03:12.701
+o una persona discapacitada
+que la necesita,
+
+00:03:12.741 --> 00:03:13.590
+pues todo el mundo protesta,
+
+00:03:13.600 --> 00:03:16.391
+y al final todo el mundo termina
+beneficiándose:
+
+00:03:16.410 --> 00:03:18.981
+los papás con los cochecitos de bebé
+de los niños,
+
+00:03:19.207 --> 00:03:20.700
+los señores que ya son mayores,
+
+00:03:20.719 --> 00:03:23.213
+las personas que tienen
+una discapacidad temporal,
+
+00:03:23.272 --> 00:03:27.039
+o incluso los que van cargadísimos
+con maletas o cargas pesadas,
+
+00:03:27.046 --> 00:03:28.922
+o los que vienen a entregar pedidos,
+
+00:03:28.943 --> 00:03:32.291
+o incluso los niños que terminan
+dándoles usos que no habíamos imaginado,
+
+00:03:32.301 --> 00:03:33.019
+como jugar.
+
+00:03:33.256 --> 00:03:36.586
+Con lo cual, veis,
+una medida de accesibilidad
+
+00:03:36.773 --> 00:03:40.308
+al final, no es solo para la persona
+que la demanda, que la requiere,
+
+00:03:40.328 --> 00:03:42.963
+que genera la polémica muchas veces
+en nuestras comunidades,
+
+00:03:42.983 --> 00:03:44.912
+sino que al final
+termina siendo para todos.
+
+00:03:44.933 --> 00:03:47.324
+Pues vamos a intentar ver
+con estos ojos
+
+00:03:47.369 --> 00:03:49.940
+las medidas de accesibilidad
+para vídeos, ¿vale?
+
+00:03:50.231 --> 00:03:53.265
+Entonces, bueno, en particular…,
+
+00:03:53.761 --> 00:03:56.628
+normalmente, cuando hablamos
+de accesibilidad de vídeos,
+
+00:03:56.712 --> 00:04:00.156
+pues hablamos de que hay que hacer
+audiodescripciones,
+
+00:04:00.331 --> 00:04:01.822
+subtitulado cerrado
+
+00:04:02.035 --> 00:04:04.260
+y transcripción.
+
+00:04:04.382 --> 00:04:08.495
+Al menos, esas tres cosas están
+muy referenciadas en la WCAG.
+
+00:04:08.698 --> 00:04:09.674
+¿Qué vamos a hacer?
+
+00:04:09.684 --> 00:04:11.309
+Bueno, pues vamos a empezar hablando
+
+00:04:11.319 --> 00:04:13.414
+primero de las audiodescripciones
+muy brevemente,
+
+00:04:13.424 --> 00:04:16.972
+porque quiero que esta charla
+sea más experiencial,
+
+00:04:17.164 --> 00:04:18.360
+más sensorial,
+
+00:04:18.444 --> 00:04:20.893
+que percibamos estos mecanismos
+
+00:04:21.119 --> 00:04:24.254
+en vez de tener que darles
+la parte teórica, ¿no?
+
+00:04:24.264 --> 00:04:27.029
+Entonces, bueno, las audiodescripciones,
+como ya sabéis,
+
+00:04:27.038 --> 00:04:29.024
+son narraciones de voz extra,
+
+00:04:29.328 --> 00:04:30.499
+o adicionales
+
+00:04:30.737 --> 00:04:34.581
+que se van a añadir en los momentos
+donde hay silencios,
+
+00:04:34.600 --> 00:04:37.867
+donde no hay conversación en el vídeo,
+¿vale?
+
+00:04:38.420 --> 00:04:42.925
+Estas narraciones van a describir
+elementos importantes visualmente,
+
+00:04:43.086 --> 00:04:45.016
+o las acciones de los personajes,
+
+00:04:45.138 --> 00:04:47.119
+para que las personas con discapacidad
+
+00:04:47.292 --> 00:04:49.980
+puedan seguir el contenido
+de manera más completa.
+
+00:04:50.314 --> 00:04:53.951
+Suelen hablar de cambios de escena,
+del entorno, de gestos
+
+00:04:53.961 --> 00:04:56.622
+de expresiones faciales,
+de vestuarios y de gráficos.
+
+00:04:56.994 --> 00:04:58.215
+Solo hay una premisa:
+
+00:04:58.352 --> 00:05:00.795
+no interrumpir el audio original.
+
+00:05:00.987 --> 00:05:03.668
+Aquí también pues depende
+del tipo de vídeo, ¿no?
+
+00:05:03.678 --> 00:05:06.784
+Hay vídeos que tienen más silencios,
+otros que tienen menos...
+
+00:05:06.852 --> 00:05:13.225
+Bueno, a veces no existe un porcentaje
+de pausas naturales suficiente
+
+00:05:13.581 --> 00:05:17.026
+y entonces se puede hablar
+de audiodescripciones extendidas,
+
+00:05:17.047 --> 00:05:21.090
+que fuerzan esas pausas
+para añadir explicaciones extra
+
+00:05:21.573 --> 00:05:24.035
+en los vídeos, ¿no?
+
+00:05:24.062 --> 00:05:28.657
+Bueno, como todo esto
+es muy teórico,
+
+00:05:29.004 --> 00:05:31.929
+pues lo que vamos a hacer
+es ver un vídeo de ejemplo, ¿no?
+
+00:05:31.949 --> 00:05:36.050
+Vamos a ver el mismo vídeo
+que es cortito, que son minuto y medio,
+
+00:05:36.321 --> 00:05:39.535
+pues lo vamos a ver primero
+sin imagen;
+
+00:05:39.960 --> 00:05:42.730
+luego, lo vamos
+a poner audiodescrito,
+
+00:05:42.749 --> 00:05:44.787
+a ver si nos dan
+las audiodescripciones
+
+00:05:44.961 --> 00:05:48.175
+un poquito más de información,
+¿vale?
+
+00:05:48.292 --> 00:05:50.273
+Entonces, vengo aquí,
+
+00:05:51.083 --> 00:05:53.699
+y voy a hacerlo grande, ¿vale?
+
+00:05:53.893 --> 00:05:55.872
+Y le voy a dar al «play».
+
+00:05:55.912 --> 00:05:58.489
+(AUDIODESCRIPCIÓN - AD)
+Observatorios futuristas
+
+00:05:58.509 --> 00:05:59.564
+bajo un cielo estrellado
+
+00:05:59.583 --> 00:06:01.451
+y el rótulo «El espacio es facinante».
+
+00:06:01.468 --> 00:06:03.415
+(NARRADORA) El espacio
+ha fascinado al hombre
+
+00:06:03.436 --> 00:06:05.004
+desde los albores de la humanidad.
+
+00:06:05.023 --> 00:06:07.766
+(AD) Un satélite de comunicación
+orbita la Tierra
+
+00:06:07.795 --> 00:06:09.067
+y la imagen se le aproxima
+
+00:06:09.071 --> 00:06:11.497
+hasta mostrarnos un monitor
+que se aloja en su superficie.
+
+00:06:11.507 --> 00:06:12.972
+[música envolvente]
+
+00:06:12.982 --> 00:06:15.109
+(NARRADORA) Vamos a conocer
+cuatro datos impresionantes
+
+00:06:15.129 --> 00:06:16.473
+relativos al espacio.
+
+00:06:16.493 --> 00:06:19.525
+[música continúa]
+[Fernando habla indistinto]
+
+00:06:19.571 --> 00:06:21.876
+(AD) Una nave futurista
+muy próxima a la Luna.
+
+00:06:22.384 --> 00:06:24.956
+(NARRADORA) Siempre vemos
+el mismo lado de la Luna,
+
+00:06:24.975 --> 00:06:27.341
+sin importar nuestra localización
+en la Tierra.
+
+00:06:27.836 --> 00:06:30.396
+(AD) Cordillera montañosa
+bajo un cielo estrellado.
+
+00:06:30.415 --> 00:06:33.925
+(NARRADORA) La Vía Láctea contiene
+más de 200 mil millones de estrellas
+
+00:06:33.944 --> 00:06:37.235
+y suficiente gas y polvo
+para formar miles de millones más.
+
+00:06:38.206 --> 00:06:40.276
+(AD) Astronauta
+suspendido en el espacio.
+
+00:06:40.425 --> 00:06:43.420
+(NARRADORA) Debido a la ausencia
+de gravedad en el espacio,
+
+00:06:43.441 --> 00:06:46.578
+los astronautas pueden crecer
+hasta cinco centímetros de altura
+
+00:06:46.598 --> 00:06:47.653
+mientras están allí.
+
+00:06:48.110 --> 00:06:49.987
+(AD) Progresión visual
+de asteroides.
+
+00:06:50.045 --> 00:06:53.761
+(NARRADORA) Cada día caen a la Tierra
+más de cien mil kilos de asteroides.
+
+00:06:53.774 --> 00:06:57.733
+La mayoría de ellos se desintegra
+al entrar en contacto con la atmósfera.
+
+00:06:57.743 --> 00:06:59.026
+[música del vídeo
+se desvanece]
+
+00:06:59.045 --> 00:06:59.934
+(FERNANDO) Bueno.
+
+00:06:59.953 --> 00:07:02.562
+¿Veis? Aquí, lo que hemos hecho,
+
+00:07:03.006 --> 00:07:05.321
+es que el vídeo original
+
+00:07:05.571 --> 00:07:09.004
+pues no tenía tan…
+solo tenía la voz femenina;
+
+00:07:09.165 --> 00:07:11.891
+hemos puesto la voz masculina
+que ha ido describiendo.
+
+00:07:12.066 --> 00:07:15.807
+Si pusiéramos el audio original,
+¿vale?
+
+00:07:15.903 --> 00:07:17.170
+Porque aquí habéis ido…,
+
+00:07:17.326 --> 00:07:20.384
+he ido hablando, la voz masculina
+ha ido completando.
+
+00:07:20.521 --> 00:07:23.234
+Si pusiéramos desde el principio,
+solo un poquito…,
+
+00:07:23.927 --> 00:07:28.876
+pues para una persona sin visión,
+la parte visual…
+
+00:07:28.917 --> 00:07:31.225
+(NARRADORA) El espacio
+ha fascinado al hombre
+
+00:07:31.244 --> 00:07:32.954
+desde los albores de la humanidad.
+
+00:07:32.964 --> 00:07:34.623
+[música envolvente]
+
+00:07:34.742 --> 00:07:40.216
+[Fernando habla indistinto]
+
+00:07:40.290 --> 00:07:42.790
+Vamos a conocer
+cuatro datos impresionantes
+
+00:07:42.811 --> 00:07:44.155
+relativos al espacio.
+
+00:07:44.421 --> 00:07:47.136
+[música continúa]
+
+00:07:50.287 --> 00:07:51.766
+Siempre vemos el mismo la...
+
+00:07:51.824 --> 00:07:57.660
+(FERNANDO) … estos silencios,
+para ir introduciendo estas AD, ¿vale?
+
+00:07:57.930 --> 00:08:00.932
+Entonces,
+fijaos que con estas descripciones,
+
+00:08:01.646 --> 00:08:04.840
+con estas audiodescripciones
+que hemos introducido en el vídeo,
+
+00:08:05.247 --> 00:08:11.680
+pues lo que hacemos es mejorar
+la comprensión de las personas
+
+00:08:12.534 --> 00:08:15.724
+del contenido del vídeo
+para personas ciegas o con baja visión.
+
+00:08:16.110 --> 00:08:20.384
+Pero también hay casos de uso
+donde podemos beneficiarnos todos:
+
+00:08:20.675 --> 00:08:24.100
+aquí, nosotros en casa
+cuando vemos la tele,
+
+00:08:24.372 --> 00:08:26.315
+pues muchas veces falta algo,
+
+00:08:26.648 --> 00:08:29.609
+estamos cenando viendo la tele,
+tenemos que ir a la cocina,
+
+00:08:29.630 --> 00:08:31.185
+hacer una pausa, parar... ¿no?
+
+00:08:31.322 --> 00:08:34.362
+Bueno, pues si viéramos el contenido
+con audiodescripciones
+
+00:08:34.632 --> 00:08:39.137
+podríamos continuar
+viendo juntos el vídeo en casa,
+
+00:08:39.313 --> 00:08:41.293
+o el programa de la televisión,
+
+00:08:41.428 --> 00:08:43.697
+sin tener que estar parando,
+reanudando,
+
+00:08:43.717 --> 00:08:47.221
+o mientras hacemos tareas domésticas,
+o mientras estás en el gimnasio,
+
+00:08:47.255 --> 00:08:50.102
+o mientras estás conduciendo,
+
+00:08:50.276 --> 00:08:53.606
+También, a veces,
+en estas audiodescripciones
+
+00:08:53.626 --> 00:08:56.453
+que dan más comprensión
+
+00:08:56.764 --> 00:09:00.420
+pues los niños pequeños entienden mejor
+las escenas, lo que está pasando,
+
+00:09:00.440 --> 00:09:02.574
+o las personas
+con discapacidad cognitiva.
+
+00:09:02.633 --> 00:09:07.120
+Entonces, ¿veis?, es un mecanismo,
+las audiodescripciones,
+
+00:09:07.449 --> 00:09:14.673
+que permite dar
+más poder de comunicación, ¿vale?
+
+00:09:15.021 --> 00:09:19.256
+Vamos a avanzar,
+a hablar de los subtítulos cerrados.
+
+00:09:19.622 --> 00:09:22.992
+Subtítulos cerrados, «closed captions»…
+Bueno.
+
+00:09:23.300 --> 00:09:25.280
+Lo primero que tenemos que hacer
+
+00:09:25.300 --> 00:09:27.184
+es diferenciarlos
+de los subtítulos normales.
+
+00:09:27.203 --> 00:09:31.285
+Los subtítulos normales muchas veces
+solo transcriben lo que se está hablando
+
+00:09:31.769 --> 00:09:33.593
+Nosotros en los subtítulos cerrados
+
+00:09:33.613 --> 00:09:35.453
+- se llaman «cerrados»
+porque normalmente no aparecen,
+
+00:09:35.473 --> 00:09:37.155
+hay que seleccionarlos, ¿vale?
+
+00:09:37.175 --> 00:09:40.352
+por eso están «cerrados»
+y hay que «abrirlos», ¿vale? -
+
+00:09:40.400 --> 00:09:43.107
+Pues es una secuencia de caracteres
+que van a representar
+
+00:09:43.117 --> 00:09:44.626
+no solo el diálogo hablado,
+
+00:09:44.684 --> 00:09:47.705
+sino también
+los elementos auditivos importantes
+
+00:09:48.054 --> 00:09:49.378
+que ocurren en el vídeo
+
+00:09:49.388 --> 00:09:52.255
+para que las personas
+con discapacidad auditiva
+
+00:09:52.343 --> 00:09:53.185
+puedan seguirlo.
+
+00:09:53.320 --> 00:09:56.766
+A veces, esos subtítulos cerrados
+se llaman «subtítulos para sordos»
+
+00:09:56.863 --> 00:09:59.016
+o «SDH» en inglés, ¿vale?
+
+00:09:59.152 --> 00:10:02.694
+Y, lo que os decía:
+no solo contienen el diálogo, ¿vale?,
+
+00:10:02.714 --> 00:10:05.234
+que lo que muchas veces se utiliza,
+
+00:10:05.428 --> 00:10:08.545
+sino que contienen
+los sonidos ambientales,
+
+00:10:08.603 --> 00:10:11.953
+la música, los efectos especiales,
+los tonos de voz…
+
+00:10:12.030 --> 00:10:14.107
+o incluso identificación de personajes,
+
+00:10:14.126 --> 00:10:15.625
+porque a veces en un vídeo
+
+00:10:15.973 --> 00:10:19.070
+hablan personas que no están
+apareciendo en la escena.
+
+00:10:19.149 --> 00:10:21.438
+Es muy importante
+que los subtítulos cerrados
+
+00:10:21.458 --> 00:10:24.366
+se presenten en el mismo momento
+
+00:10:24.425 --> 00:10:28.430
+que está siendo vocalizado
+este mensaje, ¿no?
+
+00:10:28.450 --> 00:10:30.237
+y alineados con el audio del vídeo.
+
+00:10:30.334 --> 00:10:33.530
+A veces pueden tener colores,
+a veces pueden tener posición…
+
+00:10:33.703 --> 00:10:35.723
+Hay una cosa de la que abusamos mucho
+
+00:10:35.742 --> 00:10:41.097
+que es quemar o grabar los subtítulos
+directamente en el vídeo,
+
+00:10:41.117 --> 00:10:46.007
+y eso a veces no es tan accesible
+como nos creemos
+
+00:10:46.202 --> 00:10:50.958
+porque al grabar los subtítulos,
+al quemar los subtítulos en el vídeo
+
+00:10:51.074 --> 00:10:54.385
+pues estamos haciendo que personas
+con discapacidad visual
+
+00:10:54.397 --> 00:10:57.089
+pues a lo mejor tengan
+esos problemas de contraste
+
+00:10:58.490 --> 00:11:01.451
+o incluso los subtítulos
+que aparecen en las redes sociales
+
+00:11:01.462 --> 00:11:04.028
+cuando se van iluminando
+las palabras por palabra,
+
+00:11:04.049 --> 00:11:08.188
+pues no cumplen la velocidad necesaria
+para que se pueda entender
+
+00:11:08.516 --> 00:11:11.055
+o que se pueda leer cómodamente, ¿no?
+
+00:11:11.075 --> 00:11:14.617
+Es verdad que para un vídeo corto
+de redes sociales o de tipo karaoke
+
+00:11:14.752 --> 00:11:18.063
+pues puede ser bastante distractor,
+¿no?
+
+00:11:18.719 --> 00:11:20.017
+Vamos a ver un ejemplo,
+
+00:11:20.096 --> 00:11:23.630
+el mismo ejemplo
+de nuestro vídeo del espacio
+
+00:11:24.286 --> 00:11:29.120
+ahora subtitulado y sin sonido,
+¿vale?
+
+00:11:29.410 --> 00:11:31.756
+Entonces, vengo aquí, ¿vale?
+
+00:11:32.045 --> 00:11:33.621
+Voy a quitarle el audio.
+
+00:11:33.852 --> 00:11:42.098
+Voy a seleccionar los subtítulos,
+en este caso en español, ¿vale?,
+
+00:11:42.389 --> 00:11:44.948
+y lo voy a presentar en pantalla,
+
+00:11:45.642 --> 00:11:47.622
+entonces, no vais a oír nada.
+
+00:11:49.242 --> 00:11:52.205
+Fijaos que estamos…
+esto también… paro un segundo.
+
+00:11:52.457 --> 00:11:56.635
+Estamos subtitulando…
+Podemos elegir el subtítulo
+
+00:11:56.713 --> 00:11:59.753
+solo para sordos
+
+00:11:59.774 --> 00:12:03.199
+o también el subtitulado
+que sería con las audiodescripciones.
+
+00:12:03.219 --> 00:12:06.588
+Esto luego nos va a permitir…
+Pero bueno, vamos a empezar subtitulando
+
+00:12:06.607 --> 00:12:10.574
+y vamos viendo la música
+esta que era tan inquietante,
+
+00:12:10.593 --> 00:12:13.162
+¿veis?: «música rítmica»… tal,
+
+00:12:13.172 --> 00:12:14.469
+la narradora…
+
+00:12:15.905 --> 00:12:17.885
+«música electrónica envolvente»...
+
+00:12:18.675 --> 00:12:22.641
+Se van explicando
+desde el punto de vista auditivo.
+
+00:12:22.989 --> 00:12:29.110
+[silencio]
+
+00:12:38.664 --> 00:12:40.644
+[inentendible]
+
+00:12:41.876 --> 00:12:48.386
+[silencio]
+
+00:13:14.231 --> 00:13:14.931
+Bueno.
+
+00:13:15.125 --> 00:13:17.021
+Entonces, hemos visto este vídeo
+
+00:13:17.995 --> 00:13:19.974
+y volvemos a la presentación.
+
+00:13:21.324 --> 00:13:24.636
+Entonces, ya tenéis claro
+lo que son las audiodescripciones,
+
+00:13:24.771 --> 00:13:26.751
+qué es el subtitulado cerrado
+
+00:13:26.800 --> 00:13:29.705
+y ahora vamos a hablar un poquito
+de las transcripciones.
+
+00:13:30.304 --> 00:13:34.337
+Las transcripciones suelen ser
+un documento aparte,
+
+00:13:34.530 --> 00:13:36.771
+aunque hay plataformas
+que las integran,
+
+00:13:36.993 --> 00:13:40.622
+que reproduce de manera fiel
+todo lo que se ha hablado en el vídeo
+
+00:13:40.901 --> 00:13:43.670
+incluyendo los diálogos, los sonidos
+
+00:13:43.719 --> 00:13:46.959
+y cualquier otro
+elemento verbal relevante, ¿vale?
+
+00:13:47.327 --> 00:13:51.303
+Puede incluir la descripción
+de los efectos de sonido o no.
+
+00:13:51.323 --> 00:13:52.088
+Esto depende,
+
+00:13:52.280 --> 00:13:53.625
+y es lo que os he dicho:
+
+00:13:53.645 --> 00:13:59.327
+suele estar como un archivo
+descargable anejo o anexo al vídeo.
+
+00:13:59.492 --> 00:14:01.695
+Hay plataformas como YouTube y Vimeo
+
+00:14:01.716 --> 00:14:04.401
+que aprovechan la transcripción también
+y la integran
+
+00:14:04.421 --> 00:14:06.698
+A veces hay versiones
+de las transcripciones.
+
+00:14:06.718 --> 00:14:10.125
+Una sería la redacción textual,
+la que hemos mencionado ahora,
+
+00:14:10.337 --> 00:14:13.872
+pero hay veces que también podemos
+hacer transcripciones en braille,
+
+00:14:14.073 --> 00:14:14.612
+¿vale?
+
+00:14:14.761 --> 00:14:19.428
+que permiten traer
+el texto de las audiodescripciones,
+
+00:14:19.575 --> 00:14:21.555
+el texto del subtitulado,
+
+00:14:21.602 --> 00:14:24.096
+y crear, en un braille condensado,
+
+00:14:24.501 --> 00:14:27.689
+pues la experiencia,
+o la transcripción
+
+00:14:27.709 --> 00:14:31.411
+para personas con ceguera
+o sordociegas incluso,
+
+00:14:31.431 --> 00:14:34.852
+nosotros estamos trabajando
+con vídeos para personas sordociegas,
+
+00:14:35.193 --> 00:14:40.180
+donde la versión braille del vídeo
+es todo lo que puedan percibir.
+
+00:14:40.317 --> 00:14:41.063
+¿Vale?
+
+00:14:41.250 --> 00:14:45.607
+También podemos usar
+la transcripción
+
+00:14:45.935 --> 00:14:49.040
+en la versión «lenguaje claro»
+o «lectura fácil»
+
+00:14:49.073 --> 00:14:53.991
+para que la gente con discap… [corte]
+… siendo comunicados, ¿no?
+
+00:14:54.036 --> 00:14:57.559
+Vamos a ver en ese mismo vídeo
+que tenemos ya, [se ríe]
+
+00:14:57.565 --> 00:15:00.689
+vamos a ver la transcripción
+y vamos a ver un poco...
+
+00:15:03.360 --> 00:15:05.010
+esta parte, ¿no?
+
+00:15:05.020 --> 00:15:07.166
+Entonces, fijaos:
+venimos aquí,
+
+00:15:07.525 --> 00:15:13.064
+vamos a compartir minimizando.
+
+00:15:17.146 --> 00:15:18.612
+Vamos a ver…
+
+00:15:19.724 --> 00:15:20.612
+si nos deja.
+
+00:15:23.024 --> 00:15:24.501
+Bueno, aquí…
+
+00:15:25.011 --> 00:15:26.411
+Me meto por aquí.
+
+00:15:27.088 --> 00:15:27.602
+¿Vale?
+
+00:15:27.918 --> 00:15:29.434
+Entonces, le voy a poner audio
+
+00:15:29.647 --> 00:15:31.063
+Vamos a ir viendo el vídeo.
+
+00:15:31.160 --> 00:15:34.284
+[suena el vídeo]
+
+00:15:34.294 --> 00:15:36.660
+Fijaos en Vimeo
+[se corta el vídeo]
+
+00:15:36.669 --> 00:15:38.230
+tenemos la transcripción,
+
+00:15:40.771 --> 00:15:41.299
+¿Vale?
+
+00:15:41.511 --> 00:15:45.008
+Y entonces, bueno, aquí
+con la transcripción que tenemos...
+
+00:15:45.838 --> 00:15:47.818
+Está cargando, un segundito...
+
+00:15:57.800 --> 00:15:59.780
+Tenemos aquí la transcripción.
+
+00:16:00.443 --> 00:16:02.808
+Como veis, les permite buscar,
+
+00:16:03.072 --> 00:16:04.448
+permite descargar,
+
+00:16:04.635 --> 00:16:07.527
+permite seleccionar
+si queremos marcas de tiempo o no…
+
+00:16:07.766 --> 00:16:11.146
+A veces, hay plataformas que no permiten
+descargar la transcripción
+
+00:16:11.347 --> 00:16:12.054
+y otras sí.
+
+00:16:12.382 --> 00:16:13.425
+En este sentido…
+
+00:16:15.604 --> 00:16:17.045
+estamos aquí viendo el vídeo
+
+00:16:17.295 --> 00:16:21.140
+y escuchando la transcripción a la vez.
+[suena el vídeo]
+
+00:16:21.339 --> 00:16:21.919
+¿Vale?
+
+00:16:22.774 --> 00:16:25.704
+Nosotros, veis,
+a veces sí que hacemos:
+
+00:16:25.724 --> 00:16:29.170
+Oye, pues puedes descargar
+la transcripción en braille desde aquí,
+
+00:16:29.396 --> 00:16:33.490
+o puedes la descripción completa
+desde acá.
+
+00:16:33.832 --> 00:16:38.343
+¿Veis?, siempre la ofrecemos
+como fichero de texto independiente
+
+00:16:38.353 --> 00:16:39.725
+porque, es lo que decimos,
+
+00:16:39.823 --> 00:16:45.671
+vete tú a saber quién va a necesitar
+luego esa transcripción,
+
+00:16:45.923 --> 00:16:46.862
+en qué formato,
+
+00:16:46.881 --> 00:16:50.114
+si lo quiere en un lector,
+si lo quiere repasar más tarde…
+
+00:16:50.135 --> 00:16:52.790
+Esto es otra de las medidas
+que luego vamos a hablar.
+
+00:16:52.809 --> 00:16:54.237
+Volviendo a la presentación:
+
+00:16:55.195 --> 00:16:57.637
+pues ¿qué beneficios
+tienen las transcripciones?
+
+00:16:57.671 --> 00:17:00.332
+Bueno, pues que facilitan el acceso
+a las personas
+
+00:17:00.558 --> 00:17:03.655
+con discapacidad cognitiva,
+visual o auditiva
+
+00:17:03.665 --> 00:17:04.824
+al contenido del vídeo.
+
+00:17:04.854 --> 00:17:07.065
+Pero también tiene beneficios
+para nosotros
+
+00:17:07.074 --> 00:17:10.347
+porque permite aumentar
+la visibilidad del vídeo
+
+00:17:10.357 --> 00:17:11.720
+en los motores de búsqueda,
+
+00:17:11.774 --> 00:17:15.387
+permite buscar información específica…
+
+00:17:15.700 --> 00:17:19.402
+Hay veces que son vídeos
+muy largos de clases
+
+00:17:19.742 --> 00:17:22.082
+y no queremos volver a verlo todo,
+
+00:17:22.103 --> 00:17:25.471
+si no que simplemente leyéndolo
+vamos a ir más rápido
+
+00:17:25.491 --> 00:17:28.500
+y podemos repasar o tomar notas
+o crear resúmenes.
+
+00:17:28.686 --> 00:17:31.591
+Entonces, veis, las transcripciones
+no solo benefician
+
+00:17:31.752 --> 00:17:33.437
+a la gente con discapacidad,
+
+00:17:33.611 --> 00:17:35.887
+sino que nos benefician a todos.
+
+00:17:37.501 --> 00:17:39.482
+No es obligatorio,
+
+00:17:39.681 --> 00:17:45.299
+es decir, ahora mismo según
+el Acta Europea de Accesibilidad
+
+00:17:45.309 --> 00:17:48.831
+y las distintas regulaciones
+que aplican también en América,
+
+00:17:49.190 --> 00:17:55.552
+la lengua de signos no es una medida
+requerida desde la WCAG,
+
+00:17:55.752 --> 00:17:56.858
+desde las WCAG.
+
+00:17:57.328 --> 00:18:01.482
+Es opcional, es aconsejable,
+pero no es obligatoria.
+
+00:18:01.501 --> 00:18:03.756
+En cualquier caso,
+nosotros vamos a cubrirla.
+
+00:18:03.767 --> 00:18:04.826
+Entonces, ¿qué ocurre?
+
+00:18:04.858 --> 00:18:09.011
+Bueno, pues lo que vamos a hacer
+es que va a haber un presentador
+
+00:18:09.300 --> 00:18:12.258
+o un intérprete signos
+que lo que va a hacer es,
+
+00:18:12.341 --> 00:18:15.286
+usando los movimientos de las manos,
+expresiones faciales,
+
+00:18:15.319 --> 00:18:18.121
+postura o cuerpo,
+o movimiento del cuerpo,
+
+00:18:18.205 --> 00:18:21.406
+pues va a ir comunicando
+en este lenguaje
+
+00:18:21.555 --> 00:18:24.345
+lo que está ocurriendo en el vídeo,
+¿no?
+
+00:18:24.738 --> 00:18:26.511
+Sí que es cierto, que lo sabéis ya,
+
+00:18:26.531 --> 00:18:29.617
+aquí en este congreso
+lo estamos usando,
+
+00:18:29.637 --> 00:18:32.928
+pues que cada región, cada país
+tiene su propia lengua de signos.
+
+00:18:32.948 --> 00:18:35.416
+Tenemos un montón
+de lenguas de signos:
+
+00:18:35.732 --> 00:18:38.213
+en España tenemos la española,
+la catalana,
+
+00:18:38.233 --> 00:18:42.475
+la mexicana, que tenéis vosotros,
+la colombiana, la peruana, la...
+
+00:18:42.548 --> 00:18:44.475
+bueno, la argentina... ¿Vale?
+
+00:18:44.495 --> 00:18:46.861
+Sí que hay una lengua de signos
+internacional
+
+00:18:46.882 --> 00:18:48.425
+que también se utiliza
+
+00:18:48.625 --> 00:18:54.307
+como una manera de comunicarse
+entre distintos hablantes
+
+00:18:54.377 --> 00:18:55.984
+de diferentes lenguas de signos.
+
+00:18:56.354 --> 00:18:58.615
+Suele…,
+esto es como lo de los subtítulos,
+
+00:18:58.625 --> 00:19:01.145
+suele presentarse integrada
+en el propio vídeo.
+
+00:19:01.155 --> 00:19:02.568
+No sería lo aconsejable.
+
+00:19:02.608 --> 00:19:03.695
+Lo aconsejable sería
+
+00:19:03.705 --> 00:19:07.536
+que la interpretación
+de la lengua de signos o de señas
+
+00:19:07.937 --> 00:19:15.098
+fuera una opción a presentar o no,
+como presentamos o no los subtítulos.
+
+00:19:15.464 --> 00:19:15.980
+¿Vale?
+
+00:19:16.128 --> 00:19:17.363
+Pero bueno, esto...
+
+00:19:17.383 --> 00:19:20.262
+las plataformas que soportan mal
+los subtítulos,
+
+00:19:20.282 --> 00:19:22.096
+que soportan mal la audiodescripción
+
+00:19:22.205 --> 00:19:25.496
+pues soportan bastante regular también
+la lengua de signos.
+
+00:19:25.657 --> 00:19:29.798
+Por eso la razón de muchas veces
+quemar al intérprete
+
+00:19:29.919 --> 00:19:31.489
+en esta región fija del vídeo.
+
+00:19:32.405 --> 00:19:34.514
+Vamos a ver
+un vídeo con lengua de signos,
+
+00:19:34.524 --> 00:19:36.851
+el mismo vídeo que los…
+bueno, superápido
+
+00:19:36.861 --> 00:19:40.048
+porque ya conocemos el vídeo
+de memoria,
+
+00:19:40.478 --> 00:19:44.090
+y entonces, ¿veis?, tenemos este mismo vídeo
+de «El espacio es fascinante».
+
+00:19:44.110 --> 00:19:46.990
+Esta vez lo vamos a poner con audio
+
+00:19:47.653 --> 00:19:49.067
+y vamos a verlo.
+
+00:19:49.499 --> 00:19:55.167
+[suena el vídeo]
+
+00:19:55.187 --> 00:19:57.578
+(NARRADORA)
+El espacio ha fascinado al hombre
+
+00:19:57.598 --> 00:19:59.373
+desde los albores de la humanidad.
+
+00:19:59.653 --> 00:20:03.239
+[música electrónica envolvente]
+
+00:20:06.925 --> 00:20:09.252
+Vamos a conocer
+cuatro datos impresionantes
+
+00:20:09.272 --> 00:20:10.520
+relativos al espacio.
+
+00:20:10.681 --> 00:20:16.517
+[la música continúa]
+
+00:20:16.716 --> 00:20:18.749
+Siempre vemos
+el mismo lado de la Luna,
+
+00:20:18.935 --> 00:20:21.725
+sin importar nuestra localización
+en la Tierra
+
+00:20:22.040 --> 00:20:24.290
+[música continúa]
+
+00:20:24.555 --> 00:20:28.103
+La Vía Láctea contiene
+más de 200 mil millones de estrellas
+
+00:20:28.187 --> 00:20:31.453
+y suficiente gas y polvo
+para formar miles de millones más.
+
+00:20:31.730 --> 00:20:34.404
+[música continúa]
+
+00:20:34.917 --> 00:20:37.450
+Debido a la ausencia de gravedad
+en el espacio,
+
+00:20:37.470 --> 00:20:40.799
+los astronautas pueden crecer
+hasta cinco centímetros de altura
+
+00:20:40.806 --> 00:20:41.866
+mientras están allí.
+
+00:20:42.117 --> 00:20:44.098
+[música continúa]
+
+00:20:44.207 --> 00:20:47.537
+Cada día caen a la Tierra
+más de cien mil kilos de asteroides.
+
+00:20:47.673 --> 00:20:51.387
+La mayoría de ellos se desintegra
+al entrar en contacto con la atmósfera.
+
+00:20:51.452 --> 00:20:52.376
+[se para el vídeo]
+
+00:20:52.462 --> 00:20:54.119
+(FERNANDO) Pues este era el vídeo,
+
+00:20:54.139 --> 00:20:58.369
+esta vez con interpretación
+en lengua de signos, ¿vale?
+
+00:20:58.581 --> 00:21:01.876
+¿Y qué otras medidas existen?
+
+00:21:01.898 --> 00:21:03.630
+Porque hemos hablado
+de audiodescripción,
+
+00:21:03.645 --> 00:21:06.091
+subtitulado cerrado,
+transcripción,
+
+00:21:06.265 --> 00:21:07.551
+lengua de signos...
+
+00:21:07.790 --> 00:21:12.213
+Bueno, pues vamos a hablar superápido
+de lo que ya hemos comentado antes,
+
+00:21:12.232 --> 00:21:15.034
+por ejemplo,
+las audiodescripciones extendidas,
+
+00:21:15.300 --> 00:21:18.771
+que permiten pausar el vídeo
+incluso cuando no hay silencio
+
+00:21:18.957 --> 00:21:22.261
+para poder añadir más detalles
+o más explicaciones;
+
+00:21:22.435 --> 00:21:25.521
+la navegación por capítulos
+es muy importante. ¿Por qué?
+
+00:21:25.540 --> 00:21:28.819
+Porque, hombre, en un vídeo corto
+poder ir directamente
+
+00:21:28.838 --> 00:21:33.030
+a la parte que el usuario
+quiere consumir, quiere repetir,
+
+00:21:33.255 --> 00:21:36.046
+pues ahorra mucho tiempo
+y es accesibilidad para todos,
+
+00:21:36.194 --> 00:21:39.176
+pero sobre todo también
+para las personas con discapacidad
+
+00:21:39.184 --> 00:21:43.309
+porque las personas con discapacidad
+van a tener, a lo mejor,
+
+00:21:43.500 --> 00:21:46.557
+también… [corte]
+Otra medida accesible
+
+00:21:46.567 --> 00:21:49.421
+es facilitar las descargas
+en múltiples formatos,
+
+00:21:49.441 --> 00:21:54.235
+es decir, ocurre que, a lo mejor,
+yo tengo discapacidad visual
+
+00:21:54.551 --> 00:21:56.801
+solo quiero
+la versión en audio del vídeo.
+
+00:21:57.013 --> 00:22:00.214
+¿Por qué tengo que descargar
+con mi móvil
+
+00:22:00.427 --> 00:22:03.655
+el fichero entero, con el MP4,
+con la versión del vídeo,
+
+00:22:03.675 --> 00:22:05.038
+si yo solo quiero el audio?
+
+00:22:05.263 --> 00:22:05.880
+¿No?
+
+00:22:06.119 --> 00:22:08.099
+Bueno, siempre lo que hemos dicho:
+
+00:22:08.171 --> 00:22:10.330
+ofrecer múltiples formatos
+
+00:22:10.543 --> 00:22:13.931
+es una manera de aumentar la inclusión,
+
+00:22:13.941 --> 00:22:15.393
+de fomentar la accesibilidad.
+
+00:22:15.609 --> 00:22:19.245
+Incluso, embeber metadatos
+dentro de los vídeos,
+
+00:22:19.264 --> 00:22:21.947
+sabéis que las imágenes,
+los audios y los vídeos
+
+00:22:22.121 --> 00:22:26.312
+permiten meter dentro del archivo
+metainformación:
+
+00:22:26.855 --> 00:22:29.418
+el idioma, los subtítulos,
+el de estructura,
+
+00:22:29.438 --> 00:22:32.473
+todo esto permite
+y va a permitir que en el futuro
+
+00:22:32.492 --> 00:22:35.565
+los reproductores
+automáticamente se configuren.
+
+00:22:35.624 --> 00:22:38.876
+Entonces, bueno, pues hay allí
+en esta parte de los metadatos
+
+00:22:39.306 --> 00:22:41.492
+es una cosa
+que casi todo el mundo olvida
+
+00:22:41.693 --> 00:22:44.084
+y nosotros, por ejemplo,
+incidimos bastante.
+
+00:22:44.746 --> 00:22:49.271
+En este sentido, simplemente
+por ver una versión más,
+
+00:22:49.291 --> 00:22:52.010
+aunque ya os tengo cansados
+del espacio, [se ríe]
+
+00:22:53.863 --> 00:22:58.965
+vamos a ver la versión
+con audiodescripciones extendidas, ¿vale?,
+
+00:22:59.011 --> 00:23:03.730
+y voy a comentar también alguna cosita
+de los capítulos que damos, ¿no?
+
+00:23:03.827 --> 00:23:07.259
+[suena el vídeo]
+
+00:23:07.279 --> 00:23:10.326
+(AD) Observatorios futuristas
+bajo un cielo estrellado.
+
+00:23:11.788 --> 00:23:13.543
+Satélite orbitan...
+[se interrumpe el vídeo]
+
+00:23:13.553 --> 00:23:15.533
+(FERNANDO) Esta es la versión normal.
+
+00:23:15.772 --> 00:23:19.604
+Me voy a la versión
+con audiodescripción extendida.
+
+00:23:20.279 --> 00:23:21.809
+Está aquí.
+
+00:23:29.746 --> 00:23:31.971
+Vale, pues no está aquí,
+pero la imaginamos.
+
+00:23:32.017 --> 00:23:34.884
+Entonces, ¿veis?, por ejemplo, aquí
+sí tenemos la navegación,
+
+00:23:34.904 --> 00:23:36.511
+las distintas partes del vídeo.
+
+00:23:36.581 --> 00:23:39.371
+Esto se hace, bueno,
+dependiendo de la plataforma,
+
+00:23:39.598 --> 00:23:43.119
+pues ¿veis?, se puede poner
+este fichero
+
+00:23:43.230 --> 00:23:45.569
+dependiendo de si estás en YouTube,
+estás en Vimeo,
+
+00:23:45.589 --> 00:23:48.046
+o estás en un CMS,
+estás en un gestor de contenidos,
+
+00:23:48.066 --> 00:23:49.866
+hay que hacerlo de distintas maneras.
+
+00:23:49.911 --> 00:23:52.919
+Aquí lo que os decía:
+ofrecemos las distintas descargas:
+
+00:23:52.940 --> 00:23:57.220
+por ejemplo, el formato .BRF
+para el formato braille,
+
+00:23:57.407 --> 00:23:58.848
+o el formato textual,
+
+00:23:58.880 --> 00:24:02.094
+o el formato extendido,
+que estaba aquí, que no lo encontraba,
+
+00:24:02.114 --> 00:24:04.094
+Eso es, ¿veis?, las distintas cosas.
+
+00:24:04.719 --> 00:24:05.979
+¿Vale? Bueno.
+
+00:24:07.063 --> 00:24:09.044
+No os quiero robar mucho tiempo,
+
+00:24:09.054 --> 00:24:12.075
+porque lo que quiero es que penséis
+en todas las cosas...
+
+00:24:14.059 --> 00:24:17.789
+Veis, porque va a descargar
+el formato braille
+
+00:24:18.837 --> 00:24:19.943
+y por aquí,
+
+00:24:22.084 --> 00:24:24.860
+si lo vemos, si lo descargamos...
+
+00:24:26.936 --> 00:24:30.228
+Si lo descargamos y lo abrimos
+vamos a ver un...
+
+00:24:41.802 --> 00:24:43.782
+Allí está.
+
+00:24:44.587 --> 00:24:49.588
+Bueno, vuelvo a la presentación
+y voy a ir finalizando.
+
+00:24:52.686 --> 00:24:54.776
+¿Vale? Entonces, los beneficios del...
+
+00:24:55.040 --> 00:24:57.790
+Allí ha salido el braille
+al final. [se ríe]
+
+00:24:57.875 --> 00:24:58.776
+Ha costado.
+
+00:25:01.238 --> 00:25:03.835
+Y vuelvo a la presentación,
+como os he indicado.
+
+00:25:07.813 --> 00:25:11.592
+Y, bueno, pues incluir más técnicas,
+aunque no sean obligatorias,
+
+00:25:11.613 --> 00:25:14.466
+pues mejoran la comprensión,
+la orientación, el acceso
+
+00:25:14.820 --> 00:25:16.030
+para todos, ¿no?
+
+00:25:16.216 --> 00:25:19.547
+Entonces, bueno,
+permite captar detalles no obvios,
+
+00:25:19.605 --> 00:25:22.652
+ahorrar tiempo de visualización
+entre los contenidos largos,
+
+00:25:23.532 --> 00:25:27.441
+usar el vídeo
+en entornos sin conexión
+
+00:25:27.563 --> 00:25:30.957
+o mantener la atención
+de los espectadores, ¿vale?
+
+00:25:31.184 --> 00:25:35.284
+Al final,
+yo creo que esto lo tenéis claro,
+
+00:25:35.305 --> 00:25:37.529
+pero es cierto que hay muchas razones
+
+00:25:37.549 --> 00:25:39.529
+para hacer accesibles
+los contenidos multimedia.
+
+00:25:39.549 --> 00:25:42.659
+La primera muchas veces
+es el cumplimiento legal,
+
+00:25:42.669 --> 00:25:44.059
+porque es obligatorio,
+
+00:25:44.409 --> 00:25:47.559
+pero también es el derecho
+a incluir a toda la gente,
+
+00:25:47.630 --> 00:25:49.533
+el acceso universal a los contenidos
+
+00:25:49.553 --> 00:25:51.828
+que haga nuestra institución,
+nuestra empresa,
+
+00:25:51.848 --> 00:25:54.434
+nuestro gobierno,
+nuestras corporaciones...
+
+00:25:54.453 --> 00:25:57.578
+Nosotros allí muchas veces
+sí que trabajamos en un ámbito
+
+00:25:57.687 --> 00:25:59.101
+de la accesibilidad multimedia
+
+00:25:59.121 --> 00:26:03.003
+que no es el típico solo
+de las plataformas de series,
+
+00:26:03.023 --> 00:26:03.757
+de películas,
+
+00:26:03.790 --> 00:26:06.541
+sino que estamos trabajando
+en hacer los vídeos educativos,
+
+00:26:06.561 --> 00:26:09.235
+los vídeos corporativos,
+los vídeos gubernamentales
+
+00:26:10.078 --> 00:26:11.697
+accesibles.
+
+00:26:11.950 --> 00:26:14.713
+También, no solo por incluir
+a todo el mundo,
+
+00:26:14.733 --> 00:26:17.111
+sino por darles más participación.
+
+00:26:17.248 --> 00:26:21.515
+Porque, si no les incluimos,
+no podemos darles voz.
+
+00:26:22.255 --> 00:26:25.508
+Entonces, más ciudadanía informada,
+más elementos.
+
+00:26:25.875 --> 00:26:30.014
+También en este sentido es mejor
+tener contenidos accesibles
+
+00:26:30.024 --> 00:26:34.867
+que tener distintos tipos de contenidos
+para distintos colectivos.
+
+00:26:35.094 --> 00:26:37.561
+Es más sostenible, mejora el SEO,
+
+00:26:37.672 --> 00:26:41.117
+y también estamos trabajando
+con organizaciones que nos llevan a…
+
+00:26:41.202 --> 00:26:45.340
+que nos piden hacer multimedia accesible
+porque quieren liderar,
+
+00:26:45.578 --> 00:26:48.652
+porque quieren ser el modelo
+para otros, ¿no?
+
+00:26:48.672 --> 00:26:49.971
+Porque quieren estar alineados
+
+00:26:50.001 --> 00:26:52.212
+con los Objetivos
+de Desarrollo Sostenible.
+
+00:26:52.222 --> 00:26:54.870
+Hay compañías
+y organizaciones líderes
+
+00:26:55.069 --> 00:26:57.115
+que, aparte de los puntos anteriores,
+
+00:26:57.828 --> 00:27:00.283
+pues ejecutan esa excelencia, ¿no?
+
+00:27:01.100 --> 00:27:04.277
+Poco más. Daros las gracias.
+
+00:27:04.501 --> 00:27:07.241
+No sé si tenéis alguna pregunta
+en el chat.
+
+00:27:07.761 --> 00:27:11.965
+Tenéis ahí mi correo:
+fernando.redondo@lvis.es.
+
+00:27:11.985 --> 00:27:14.389
+Tenéis la página,
+nos podéis seguir en LinkedIn.
+
+00:27:14.627 --> 00:27:18.433
+Cualquier cosa que necesitéis
+estamos a vuestra disposición.
+
+00:27:19.035 --> 00:27:22.068
+Muchísimas gracias
+por harberme permitido
+
+00:27:23.002 --> 00:27:25.723
+compartir con vosotros
+un poquito de lo que hacemos.
+
