@@ -1,0 +1,45 @@
+---
+layout: base.njk
+title: Más allá del botón play — Fernando Redondo (CLAU 2026)
+extraStyles:
+  - /assets/css/ableplayer.css
+  - /assets/css/ableplayer-overrides.css
+extraScripts:
+  - /assets/js/vendor/jquery-3.7.1.min.js
+  - /assets/js/vendor/ableplayer/ableplayer.min.js
+  - /assets/js/ableplayer-noconflict.js
+  - /assets/js/able-player-sign-selector.js
+---
+{# TODO (prueba local): sustituir por el bucket S3 real cuando se suban los vídeos. #}
+{% set charlaVideoBase = "/assets/videos/examples/charla-fernando-redondo" %}
+{% set signCountries = [
+  { code: "AR", label: "Argentina", file: "charla-signante-AR.mp4" },
+  { code: "CL", label: "Chile", file: "charla-signante-CL.mp4" },
+  { code: "CO", label: "Colombia", file: "charla-signante-CO.mp4" },
+  { code: "MX", label: "México", file: "charla-signante-MX.mp4" }
+] %}
+
+<section id="examples-featured" class="wrapper clearfix" aria-labelledby="examples-featured-heading">
+  <div class="examples-featured-header">
+    <h1 id="examples-featured-heading">Más allá del botón play</h1>
+    <h2 class="color-primary">Charla de Fernando Redondo en CLAU 2026</h2>
+  </div>
+
+  <div class="examples-featured-player">
+    <div class="able-player-wrapper">
+      <video id="examples-charla-video" data-able-player preload="auto" aria-describedby="examples-charla-descripcion">
+        <source type="video/mp4" src="{{ charlaVideoBase }}/charla.mp4" data-sign-src="{{ charlaVideoBase }}/{{ signCountries[0].file }}">
+      </video>
+      <div id="examples-charla-descripcion" class="sr-only">Charla "Más allá del botón play: ¿Cómo hacer tus vídeos accesibles e inclusivos?" de Fernando Redondo, con interpretación en lengua de signos.</div>
+    </div>
+
+    <div class="sign-country-panel" data-sign-target="examples-charla-video">
+      <p class="sign-country-panel__intro">Elige el país para ver la interpretación correspondiente en lengua de signos.</p>
+      <div class="sign-country-tabs" role="group" aria-label="Variante de lengua de signos">
+        {%- for country in signCountries %}
+        <button type="button" class="sign-country-tab{{ ' is-active' if loop.first }}" aria-pressed="{{ 'true' if loop.first else 'false' }}" data-sign-src="{{ charlaVideoBase }}/{{ country.file }}">{{ country.label }}</button>
+        {%- endfor %}
+      </div>
+    </div>
+  </div>
+</section>
