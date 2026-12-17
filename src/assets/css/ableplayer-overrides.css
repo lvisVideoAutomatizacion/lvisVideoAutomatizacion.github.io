@@ -9,3 +9,11 @@
   width: 100% !important;
   height: auto !important;
 }
+
+/* Ocultar los botones de velocidad (más rápido/más lento): no aportan valor
+   en nuestros vídeos y añaden ruido visual a la barra de controles. */
+.able-button-handler-faster,
+.able-button-handler-slower,
+.able-button-handler-slower + .able-pipe {
+  display: none !important;
+}

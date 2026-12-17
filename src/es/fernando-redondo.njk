@@ -10,8 +10,7 @@ extraScripts:
   - /assets/js/ableplayer-noconflict.js
   - /assets/js/able-player-sign-selector.js
 ---
-{# TODO (prueba local): sustituir por el bucket S3 real cuando se suban los vídeos. #}
-{% set charlaVideoBase = "/assets/videos/examples/charla-fernando-redondo" %}
+{% set charlaVideoBase = "https://lvis-services-test.s3.eu-west-1.amazonaws.com/web_public_videos/examples/charla-fernando-redondo" %}
 {% set signCountries = [
   { code: "AR", label: "Argentina", file: "charla-signante-AR.mp4" },
   { code: "CL", label: "Chile", file: "charla-signante-CL.mp4" },
