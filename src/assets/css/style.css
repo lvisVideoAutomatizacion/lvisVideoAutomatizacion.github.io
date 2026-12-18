@@ -843,7 +843,12 @@ p {
 	/* padding-top: 90px !important; */
 	padding-bottom: 150px !important;
 	background-color: var(--color-blue-dark);
-	background-image: url('../images/backgrounds/white-wave.svg')
+	background-image: url('../images/backgrounds/white-wave.svg');
+	/* Contiene los z-index internos de Able Player (hasta 8000) en un
+	   contexto de apilamiento propio, para que nunca superen al header
+	   fijo del sitio (z-index:1000) al hacer scroll. */
+	position: relative;
+	z-index: 1;
 }
 
 #hero p {

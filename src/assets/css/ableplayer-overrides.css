@@ -2,6 +2,13 @@
 
 .able-player-wrapper {
   width: 100%;
+  /* Algunas páginas heredan font-size:0 de `.wrapper` (truco para quitar
+     huecos entre columnas inline-block); sin restaurarlo aquí, los
+     subtítulos de Able Player (font-size: 100% relativo) quedan invisibles.
+     Se aplica dentro del propio reproductor, no en el contenedor de la
+     sección, para no alterar el ancho de las columnas que dependen de ese
+     font-size:0 (p.ej. el grid de dos columnas del hero). */
+  font-size: 16px;
 }
 
 .able-player-wrapper .able-player,
